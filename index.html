@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Rose — Happy Birthday</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Montserrat:wght@200;400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Audio Permission -->
+    <div id="audio-overlay" class="audio-prompt-overlay">
+        <div class="audio-prompt-card">
+            <h2 class="cinzel-text">For Rose</h2>
+            <p class="montserrat-text">Experience the magic with sound.</p>
+            <button id="start-experience-btn" class="luxury-btn">Enter Experience</button>
+        </div>
+    </div>
+
+    <canvas id="petal-canvas"></canvas>
+    <div id="tsparticles"></div>
+
+    <main class="experience-container">
+        <!-- Scene 1: Premium Intro -->
+        <section id="scene-1" class="scene active-scene flex-center">
+            <div class="intro-text-wrapper text-center">
+                <p class="narrative-text intro-msg-1 montserrat-text">Someone...</p>
+                <p class="narrative-text intro-msg-2 montserrat-text">is waiting...</p>
+                <p class="narrative-text intro-msg-3 montserrat-text">for this moment.</p>
+            </div>
+            <div id="intro-rose" class="cinematic-rose-container hidden">
+                <svg class="blooming-rose-svg" viewBox="0 0 100 100">
+                    <path class="stem" d="M50,40 Q52,70 48,95" fill="none" stroke="#1d381c" stroke-width="2"/>
+                    <path class="leaf-left" d="M50,65 Q35,60 47,50 Q48,60 50,65" fill="#274e25"/>
+                    <g class="rose-petals-group">
+                        <path class="petal outer-petal" d="M50,40 C30,30 35,10 50,22 C65,10 70,30 50,40 Z" fill="#b30c1b"/>
+                        <path class="petal inner-petal" d="M50,35 C44,30 45,22 50,28 C55,22 56,30 50,35 Z" fill="#ff2e44"/>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Scene 2: Countdown -->
+        <section id="scene-2" class="scene flex-center hidden-scene">
+            <h2 class="countdown-title cinzel-text">Countdown to Her Birthday</h2>
+            <div class="glass-countdown-container">
+                <div class="countdown-card"><span id="days">00</span><small>Days</small></div>
+                <div class="countdown-card"><span id="hours">00</span><small>Hours</small></div>
+                <div class="countdown-card"><span id="minutes">00</span><small>Mins</small></div>
+                <div class="countdown-card"><span id="seconds">00</span><small>Secs</small></div>
+            </div>
+        </section>
+
+        <!-- Scene 4: Love Letter (Line by Line) -->
+        <section id="scene-4" class="scene flex-center hidden-scene">
+            <div id="letter-display" class="letter-sequential playfair-text">
+                <!-- Lines injected here -->
+            </div>
+        </section>
+
+        <!-- Scene 5: Floating Hearts -->
+        <section id="scene-5" class="scene hidden-scene">
+            <div class="hearts-instruction text-center">
+                <p class="glow-text">Touch the hearts of our story ❤️</p>
+                <p id="hearts-counter" class="small-counter">Memory: 0 / 5</p>
+            </div>
+            <div id="dynamic-hearts-boundary" class="hearts-field-container"></div>
+            
+            <div id="swiper-gallery-modal" class="gallery-modal flex-center">
+                <div class="modal-blur-bg"></div>
+                <div class="modal-close-trigger">&times;</div>
+                <div class="swiper-master-container swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="/rose2.jpg.jpeg"></div>
+                        <div class="swiper-slide"><img src="image.jpeg"></div>
+                        <div class="swiper-slide"><img src="rose3.jpg.jpeg"></div>
+                        <div class="swiper-slide"><img src="rose4.jpg.jpeg"></div>
+                        <div class="swiper-slide"><img src="rose5.jpeg"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 6: Final Epilogue -->
+        <section id="scene-6-7" class="scene flex-center hidden-scene">
+            <div class="final-content text-center">
+                <div class="final-rose-box">
+                    <svg class="blooming-rose-svg" viewBox="0 0 100 100">
+                        <path class="stem" d="M50,40 Q52,70 48,95" fill="none" stroke="#1d381c" stroke-width="2"/>
+                        <path class="petal" d="M50,40 C30,30 35,10 50,22 C65,10 70,30 50,40 Z" fill="#b30c1b"/>
+                    </svg>
+                </div>
+                <div id="final-messages" class="playfair-text italic">
+                    <!-- Final emotional lines here -->
+                </div>
+                <div id="signature" class="signature-box montserrat-text">
+                    <p>Made with Love ❤️</p>
+                    <p class="cinzel-text">— Shahmeer</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/howler@2.2.4/dist/howler.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
